@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.0 — 2026-12-11
+
+### Added
+- **Series and patient count for comparison questions.** When the question compares techniques, implants or
+  interventions, the guide now carries a count section: one summary table per comparison group and one table
+  of series per group (technique as stated, sample size, follow-up, outcome and failure). A series is counted
+  only when its abstract states both the technique and the sample size; cohorts published twice are counted
+  once; mixed, adjunct and unspecified series are listed apart; probable cohort overlaps are flagged.
+- The checkpoint asks the user to confirm which comparison groups must stay separate.
+
 ## 1.2.0 — 2026-11-12
 
 ### Added

@@ -241,7 +241,9 @@ Then settle **three** things — never assume an answer:
 
 - **Search depth:** **Quick scan (5)** · **Standard review (10)** · **Deep dive (20)**. Say when the field is
   small enough that a standard review will probably saturate it.
-- **Sub-areas:** go ahead / adjust / add one / swap one.
+- **Sub-areas:** go ahead / adjust / add one / swap one. When the question compares techniques, implants or
+  interventions, name the comparison groups here and have the user confirm which ones must stay separate
+  (for example an intermediate variant that must not be pooled with either arm).
 - **Output language of the document: English · French · Bilingual (English document, French executive
   summary).** English is the working default because the guide usually feeds directly into manuscript
   writing — but the language is **never applied silently**. If the user has not stated it, ask it as the
@@ -310,6 +312,26 @@ systematic review, and that references must be verified before citation.
 **Section 1 — Topic Overview.** One tight paragraph (4–6 sentences): what the topic is and why it matters;
 which framework was used (PICO) and the sub-areas it revealed; a one-line characterization of the evidence
 landscape (robust on X, sparse on Y; highest level of evidence available; how many RCTs exist).
+
+**Section 1b — Series and patient count (comparison questions only).** When the question compares
+techniques, implants or interventions, or the user asks how many series or patients exist, add this section
+right after the overview and renumber nothing else. One summary table (`Group | Series | Patients / units |
+Caveat`), then one table per group (`Study | Technique as stated | n | Follow-up | Outcome and failure`).
+Rules:
+
+- Count a series in a group only when its **abstract states both the technique and the sample size**. Use
+  the group definitions confirmed at the checkpoint; never pool a group the user asked to keep separate.
+- Keep the unit each abstract reports (patients, wrists, hips…) and say so; do not convert.
+- Count a cohort once when it is published twice (longer follow-up, translated version) and say which
+  papers were merged.
+- List apart, and leave out of the totals: series whose abstract does not name the technique, mixed
+  series whose groups cannot be separated, adjunct series (the procedure added to another operation), and
+  series for a different indication.
+- Flag probable cohort overlap (same centre, overlapping years, shared authors) as a caveat; do not resolve
+  it by guessing.
+- State that the count is a floor drawn from abstracts, not a census, and print next to it the counts that
+  published systematic reviews report, so the reader sees why the figures differ.
+- Compute the totals with code when code execution exists, and recheck them in Phase 5.
 
 **Section 2 — Start Here: Priority Reading Order.** The most actionable section. Curate **5–7 papers** across
 all sub-areas in the order a newcomer should read them:
